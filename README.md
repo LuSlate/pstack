@@ -1,3 +1,5 @@
+**English** | [简体中文](./README.zh-CN.md)
+
 > **Antigravity Standalone Port of `pstack`**
 >
 > Synced from [`cursor/plugins/pstack`](https://github.com/cursor/plugins/tree/main/pstack) (`6e5454d3`) with Antigravity adaptations:

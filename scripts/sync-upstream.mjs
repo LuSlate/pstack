@@ -217,7 +217,9 @@ function buildAntigravityManifest(upstreamManifest) {
 
 function buildReadme(upstreamReadme, upstreamSha) {
   const shaNote = upstreamSha ? ` (\`${upstreamSha.slice(0, 8)}\`)` : "";
-  const header = `> **Antigravity Standalone Port of \`pstack\`**
+  const header = `**English** | [简体中文](./README.zh-CN.md)
+
+> **Antigravity Standalone Port of \`pstack\`**
 >
 > Synced from [\`cursor/plugins/pstack\`](${UPSTREAM_REPO}/tree/main/pstack)${shaNote} with Antigravity adaptations:
 > - Native Antigravity manifest (\`plugin.json\`) and bundled logo (\`assets/logo.png\`)
